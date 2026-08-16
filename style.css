@@ -1,0 +1,23 @@
+body{
+        background-color: #f8f8f8;
+    font-family: Arial, sans-serif;
+}
+
+.game_card{
+     text-align: center;
+     padding: 20px;
+     
+     border-radius: 10px;
+}
+
+.game_card img {
+    
+}
+
+
+.game-card button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
